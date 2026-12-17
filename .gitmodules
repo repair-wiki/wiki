@@ -1,7 +1,7 @@
 [submodule "extensions/PageForms"]
 	path = extensions/PageForms
 	url = git@github.com:wikimedia/mediawiki-extensions-PageForms.git
-	branch = REL1_44
+	branch = master
 
 [submodule "extensions/mw-discord"]
 	path = extensions/mw-discord
